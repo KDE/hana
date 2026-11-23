@@ -126,7 +126,7 @@ msgstr "运行"
 #: src/Components/ShowThumbTimeField.qml:17
 msgctxt "@option:check"
 msgid "Show thumbnails time"
-msgstr ""
+msgstr "显示缩略图时间"
 
 #: src/Components/ShowVideoInfoField.qml:17
 msgctxt "@option:check"
