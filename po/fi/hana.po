@@ -1,13 +1,13 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the hana package.
-# SPDX-FileCopyrightText: 2025 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2025, 2026 Tommi Nieminen <translator@legisign.org>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: hana\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-01 00:54+0000\n"
-"PO-Revision-Date: 2025-10-12 20:38+0300\n"
+"PO-Revision-Date: 2026-11-05 17:03+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -124,10 +124,11 @@ msgctxt "@action:button"
 msgid "Run"
 msgstr "Käynnistä"
 
+# Vai ”kesto”? Vaikea tietää, kun ei tiedä, mistä pienoiskuvista on kyse.
 #: src/Components/ShowThumbTimeField.qml:17
 msgctxt "@option:check"
 msgid "Show thumbnails time"
-msgstr ""
+msgstr "Näytä pienoiskuvien kesto"
 
 #: src/Components/ShowVideoInfoField.qml:17
 msgctxt "@option:check"
