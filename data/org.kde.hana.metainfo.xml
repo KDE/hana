@@ -30,6 +30,7 @@
   <name xml:lang="sv">Hana</name>
   <name xml:lang="tr">Hana</name>
   <name xml:lang="uk">Hana</name>
+  <name xml:lang="uz">Hana</name>
   <name xml:lang="zh-CN">Hana 视频缩略图生成器</name>
   <name xml:lang="zh-TW">Hana</name>
   <id>org.kde.hana</id>
@@ -65,6 +66,7 @@
   <summary xml:lang="tr">Video küçük görseli üreteci</summary>
   <summary xml:lang="ug">سىن كىچىك سۈرىتى ھاسىللىغۇچ</summary>
   <summary xml:lang="uk">Програма для створення мініатюр відеоданих</summary>
+  <summary xml:lang="uz">Video eskizlar yaratuvçisi</summary>
   <summary xml:lang="zh-CN">视频缩略图生成器</summary>
   <summary xml:lang="zh-TW">影片縮圖產生器</summary>
   <developer id="org.kde">
@@ -96,6 +98,7 @@
     <p xml:lang="sv">Program för att skapa miniatyrbilder från videofiler och sammanfoga dem till en bild.</p>
     <p xml:lang="tr">Hana, video dosyalarından küçük görseller oluşturmak ve onları tek bir görselde birleştirmek için bir uygulamadır.</p>
     <p xml:lang="uk">Програма для створення зображень мініатюр на основі файлів відеоданих та об'єднання їх в одне зображення.</p>
+    <p xml:lang="uz">Video fayllardan eskiz tasvirlarni yaratiş va ularni bitta tasvirga birlaştiriş uçun ilova.</p>
     <p xml:lang="zh-CN">用于从视频文件创建缩略图并将其合并为一张图像的应用程序。</p>
     <p xml:lang="zh-TW">從影片檔案建立縮圖影像然後合併成單一影像用的應用程式。</p>
     <p>Features</p>
@@ -124,6 +127,7 @@
     <p xml:lang="tr">Özellikler</p>
     <p xml:lang="ug">ئىقتىدار</p>
     <p xml:lang="uk">Можливості</p>
+    <p xml:lang="uz">Imkoniyatlar</p>
     <p xml:lang="zh-CN">程序功能</p>
     <p xml:lang="zh-TW">功能</p>
     <ul>
@@ -152,6 +156,7 @@
       <li xml:lang="sv">parallell bearbetning</li>
       <li xml:lang="tr">Paralel işleme</li>
       <li xml:lang="uk">паралельна обробка</li>
+      <li xml:lang="uz">parallel qayta işlaş</li>
       <li xml:lang="zh-CN">并行处理</li>
       <li xml:lang="zh-TW">平行處理</li>
       <li>set number of rows and columns</li>
@@ -179,6 +184,7 @@
       <li xml:lang="sv">ange antal rader och kolumner</li>
       <li xml:lang="tr">Satır ve sütün sayısını ayarlayabilme olanağı</li>
       <li xml:lang="uk">встановлення кількості рядків і стовпчиків</li>
+      <li xml:lang="uz">satrlar va ustunlar sonini belgilaş</li>
       <li xml:lang="zh-CN">设置行数和列数</li>
       <li xml:lang="zh-TW">設定列數與欄數</li>
       <li>toggle file info</li>
@@ -206,6 +212,7 @@
       <li xml:lang="sv">visa eller dölj filinformation</li>
       <li xml:lang="tr">Dosya bilgisini gösterme olanağı</li>
       <li xml:lang="uk">вмикання і вимикання відомостей щодо файлів</li>
+      <li xml:lang="uz">fayl maʼlumotini yoqiş/öçiriş</li>
       <li xml:lang="zh-CN">显示和隐藏文件信息</li>
       <li xml:lang="zh-TW">切換檔案資訊</li>
       <li>set thumbnail width and spacing</li>
@@ -233,6 +240,7 @@
       <li xml:lang="sv">ange miniatyrbildens bredd och mellanrum</li>
       <li xml:lang="tr">Küçük görsel genişliğini ve boşluklandırmayı ayarla</li>
       <li xml:lang="uk">встановлення ширини мініатюр та інтервалів між мініатюрами</li>
+      <li xml:lang="uz">eskiz eni va oraliğini belgilaş</li>
       <li xml:lang="zh-CN">设置缩略图宽度和间距</li>
       <li xml:lang="zh-TW">設定縮圖寬度與間距</li>
       <li>set background and text colors</li>
@@ -260,6 +268,7 @@
       <li xml:lang="sv">ange bakgrund och textfärger</li>
       <li xml:lang="tr">Arka plan ve metin renklerini ayarla</li>
       <li xml:lang="uk">встановлення кольорів тла і тексту</li>
+      <li xml:lang="uz">fon va matn ranglarini belgilaş</li>
       <li xml:lang="zh-CN">设置背景和文本颜色</li>
       <li xml:lang="zh-TW">設定背景與文字顏色</li>
     </ul>
@@ -291,6 +300,7 @@
         <p xml:lang="sv">Första utgåvan.</p>
         <p xml:lang="tr">İlk yayım</p>
         <p xml:lang="uk">Перший випуск.</p>
+        <p xml:lang="uz">Birinçi reliz.</p>
         <p xml:lang="zh-CN">首个正式版本。</p>
         <p xml:lang="zh-TW">首次釋出。</p>
       </description>
@@ -323,6 +333,7 @@
       <caption xml:lang="sv">Huvudfönster med en enda fil (ljust tema)</caption>
       <caption xml:lang="tr">Tek bir dosyayı gösteren ana pencere (açık tema)</caption>
       <caption xml:lang="uk">Головне вікно з одним файлом (світла тема)</caption>
+      <caption xml:lang="uz">Bitta fayl bilan asosiy oyna (yoruğ mavzu)</caption>
       <caption xml:lang="zh-CN">显示单个文件的主窗口 (浅色主题)</caption>
       <caption xml:lang="zh-TW">主視窗，顯示一個檔案（亮色主題）</caption>
     </screenshot>
@@ -352,6 +363,7 @@
       <caption xml:lang="sv">Huvudfönster med flera filer (ljust tema)</caption>
       <caption xml:lang="tr">Birden çok dosyayı gösteren ana pencere (açık tema)</caption>
       <caption xml:lang="uk">Головне вікно з декількома файлами (світла тема)</caption>
+      <caption xml:lang="uz">Köp fayllar bilan asosiy oyna (yoruğ mavzu)</caption>
       <caption xml:lang="zh-CN">显示多个文件的主窗口 (浅色主题)</caption>
       <caption xml:lang="zh-TW">主視窗，顯示多個檔案（亮色主題）</caption>
     </screenshot>
@@ -381,6 +393,7 @@
       <caption xml:lang="sv">Huvudfönster med flera filer (mörkt tema)</caption>
       <caption xml:lang="tr">Birden çok dosyayı gösteren ana pencere (koyu tema)</caption>
       <caption xml:lang="uk">Головне вікно з одним файлом (темна тема)</caption>
+      <caption xml:lang="uz">Köp fayllar bilan asosiy oyna (qorongği mavzu)</caption>
       <caption xml:lang="zh-CN">显示多个文件的主窗口 (深色主题)</caption>
       <caption xml:lang="zh-TW">主視窗，顯示多個檔案（暗色主題）</caption>
     </screenshot>
