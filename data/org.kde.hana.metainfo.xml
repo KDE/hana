@@ -21,6 +21,7 @@
   <name xml:lang="ka">Hana</name>
   <name xml:lang="ko">Hana</name>
   <name xml:lang="lt">Hana</name>
+  <name xml:lang="lv">Hana</name>
   <name xml:lang="nl">Hana</name>
   <name xml:lang="nn">Hana</name>
   <name xml:lang="pt-BR">Hana</name>
@@ -56,6 +57,7 @@
   <summary xml:lang="ka">ვიდეოს მინიატურების გენერატორი</summary>
   <summary xml:lang="ko">동영상 섬네일 생성기</summary>
   <summary xml:lang="lt">Vaizdo įrašo miniatiūrų generatorius</summary>
+  <summary xml:lang="lv">Video sīktēlu ģenerators</summary>
   <summary xml:lang="nl">Generator van videominiaturen</summary>
   <summary xml:lang="nn">Miniatyrbiletgenerator for videoar</summary>
   <summary xml:lang="pt-BR">Gerador de miniaturas de vídeo</summary>
@@ -89,6 +91,7 @@
     <p xml:lang="ka">აპლიკაცია მინიატურის გამოსახულებების შესაქმნელად ვიდეოფაილებიდან და მათი ერთ გამოსახულებაში გასაერთიანებლად.</p>
     <p xml:lang="ko">동영상에서 섬네일 그림을 생성하여 하나의 그림으로 합쳐서 보여 줍니다.</p>
     <p xml:lang="lt">Programa, skirta iš vaizdo įrašo failo sukurti miniatiūrų paveikslus ir sujungti juos į vieną bendrą paveikslą.</p>
+    <p xml:lang="lv">Lietotne sīktēlu izveidei no video datnēm un to apvienošanai vienā attēlā.</p>
     <p xml:lang="nl">Toepassing om miniatuurafbeeldingen uit videobestanden te maken en ze samen te voegen in één afbeelding.</p>
     <p xml:lang="nn">Program for å laga miniatyr­bilete frå video­filer og setja dei saman til eitt bilete.</p>
     <p xml:lang="pt-BR">Aplicativo para criar imagens em miniatura a partir de arquivos de vídeo e uni-las em uma única imagem.</p>
@@ -117,6 +120,7 @@
     <p xml:lang="ka">თვისებები</p>
     <p xml:lang="ko">기능</p>
     <p xml:lang="lt">Ypatybės</p>
+    <p xml:lang="lv">Iespējas</p>
     <p xml:lang="nl">Mogelijkheden</p>
     <p xml:lang="nn">Funksjonar</p>
     <p xml:lang="pt-BR">Funcionalidades</p>
@@ -147,6 +151,7 @@
       <li xml:lang="ka">პარალელური დამუშავება</li>
       <li xml:lang="ko">병렬 처리</li>
       <li xml:lang="lt">lygiagretus apdorojimas</li>
+      <li xml:lang="lv">paralēla apstrāde</li>
       <li xml:lang="nl">parallelle verwerking</li>
       <li xml:lang="nn">Parallell prosessering</li>
       <li xml:lang="pt-BR">processamento paralelo</li>
@@ -175,6 +180,7 @@
       <li xml:lang="ka">მწკრივების და სვეტების რაოდენობის დაყენება</li>
       <li xml:lang="ko">행과 열 개수 지정 가능</li>
       <li xml:lang="lt">galimybė nustatyti eilučių ir stulpelių skaičių</li>
+      <li xml:lang="lv">rindu un kolonnu skaita iestatīšana</li>
       <li xml:lang="nl">aantal rijen en kolommen instellen</li>
       <li xml:lang="nn">Vel talet på rader og kolonnar</li>
       <li xml:lang="pt-BR">define o número de linhas e colunas</li>
@@ -203,6 +209,7 @@
       <li xml:lang="ka">ფაილის ინფორმაციის გადართვა</li>
       <li xml:lang="ko">파일 정보 표시 전환</li>
       <li xml:lang="lt">informacijos apie failą perjungimas</li>
+      <li xml:lang="lv">datnes informācijas ieslēgšana/izslēgšana</li>
       <li xml:lang="nl">bestandsinformatie omschakelen</li>
       <li xml:lang="nn">Slå på/av filinformasjon</li>
       <li xml:lang="pt-BR">alterna informações do arquivo</li>
@@ -231,6 +238,7 @@
       <li xml:lang="ka">დააყენეთ მინიატურების სიგანე და ინტერვალი</li>
       <li xml:lang="ko">섬네일 폭과 간격 정의</li>
       <li xml:lang="lt">galimybė nustatyti miniatiūrų plotį ir tarpus tarp jų</li>
+      <li xml:lang="lv">sīktēlu platuma un atstarpes iestatīšana</li>
       <li xml:lang="nl">breedte en spatiëring van miniaturen instellen</li>
       <li xml:lang="nn">Vel breidd på og avstand mellom miniatyrbilete</li>
       <li xml:lang="pt-BR">define a largura e espaçamento da miniatura</li>
@@ -259,6 +267,7 @@
       <li xml:lang="ka">დააყენეთ ფონის და ტექსტის ფერები</li>
       <li xml:lang="ko">배경색과 글자색 정의</li>
       <li xml:lang="lt">galimybė nustatyti fono ir teksto spalvas</li>
+      <li xml:lang="lv">fona un teksta krāsu iestatīšana</li>
       <li xml:lang="nl">achtergrond en tekstkleuren instellen</li>
       <li xml:lang="nn">Vel farge på tekst og bakgrunn</li>
       <li xml:lang="pt-BR">define o plano de fundo e as cores do texto</li>
@@ -291,6 +300,7 @@
         <p xml:lang="ka">პირველი რელიზი.</p>
         <p xml:lang="ko">첫 릴리스.</p>
         <p xml:lang="lt">Pirmoji laida.</p>
+        <p xml:lang="lv">Pirmais laidiens.</p>
         <p xml:lang="nl">Eerste uitgave.</p>
         <p xml:lang="nn">Første utgåve.</p>
         <p xml:lang="pt-BR">Primeiro lançamento.</p>
@@ -324,6 +334,7 @@
       <caption xml:lang="ka">მთავარი ფანჯარა ერთი ფაილით (ღია თემა)</caption>
       <caption xml:lang="ko">단일 파일을 연 주 창(밝은 테마)</caption>
       <caption xml:lang="lt">Pagrindinis langas su vienu failu (šviesus apipavidalinimas)</caption>
+      <caption xml:lang="lv">Galvenais logs ar vienu datni (gaišais motīvs)</caption>
       <caption xml:lang="nl">Hoofdvenster met een enkel bestand (licht thema)</caption>
       <caption xml:lang="nn">Hovudvindauget med éi fil (lyst tema)</caption>
       <caption xml:lang="pt-BR">Janela principal com um único arquivo (tema claro)</caption>
@@ -354,6 +365,7 @@
       <caption xml:lang="ka">მთავარი ფანჯარა ერთზე მეტი ფაილით (ღია თემა)</caption>
       <caption xml:lang="ko">여러 파일을 연 주 창(밝은 테마)</caption>
       <caption xml:lang="lt">Pagrindinis langas su keliais failais (šviesus apipavidalinimas)</caption>
+      <caption xml:lang="lv">Galvenais logs ar vairākām datnēm (gaišais motīvs)</caption>
       <caption xml:lang="nl">Hoofdvenster met een meerdere bestanden (licht thema)</caption>
       <caption xml:lang="nn">Hovudvindauget med fleire filer (lyst tema)</caption>
       <caption xml:lang="pt-BR">Janela principal com múltiplos arquivos (tema claro)</caption>
@@ -384,6 +396,7 @@
       <caption xml:lang="ka">მთავარი ფანჯარა ერთზე მეტი ფაილით (მუქი თემა)</caption>
       <caption xml:lang="ko">여러 파일을 연 주 창(어두운 테마)</caption>
       <caption xml:lang="lt">Pagrindinis langas su keliais failais (tamsus apipavidalinimas)</caption>
+      <caption xml:lang="lv">Galvenais logs ar vairākām datnēm (tumšais motīvs)</caption>
       <caption xml:lang="nl">Hoofdvenster met een meerdere bestanden (donker thema)</caption>
       <caption xml:lang="nn">Hovudvindauget med fleire filer (mørkt tema)</caption>
       <caption xml:lang="pt-BR">Janela principal com múltiplos arquivos (tema escuro)</caption>
