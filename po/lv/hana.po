@@ -1,0 +1,193 @@
+# Latvian translation for hana.
+# This file is distributed under the same license as the hana package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: hana\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-01 00:54+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: src/Components/AddFilesField.qml:18
+msgctxt "@action:button"
+msgid "Add files"
+msgstr "Pievienot datnes"
+
+#: src/Components/AddFilesField.qml:27
+msgctxt "@title:window"
+msgid "Select files"
+msgstr "Izvēlieties datnes"
+
+#: src/Components/AvoidDarkFramesField.qml:17
+msgctxt "@option:check"
+msgid "Avoid dark frames"
+msgstr "Izvairīties no tumšiem kadriem"
+
+#: src/Components/AvoidDarkFramesField.qml:26
+msgctxt "@info:tooltip"
+msgid ""
+"Checked: tries to avoid very dark frames by changing the time the thumbnail "
+"is taken<br><b>Can be very slow</b><br><br>Unchecked: thumbnail is taken "
+"regardless of its content"
+msgstr ""
+"Atzīmēts: mēģina izvairīties no ļoti tumšiem kadriem, mainot sīktēla "
+"uzņemšanas laiku<br><b>Var būt ļoti lēni</b><br><br>Neatzīmēts: sīktēls tiek "
+"uzņemts neatkarīgi no tā satura"
+
+#: src/Components/BackgroundField.qml:21
+#: src/Components/VideoInfoBackgroundColorField.qml:23
+msgctxt "@label"
+msgid "Background color"
+msgstr "Fona krāsa"
+
+#: src/Components/BackgroundField.qml:48
+#: src/Components/VideoInfoBackgroundColorField.qml:50
+#: src/Components/VideoInfoTextColorField.qml:50
+msgctxt "@info:tooltip"
+msgid "Select a color"
+msgstr "Izvēlieties krāsu"
+
+#: src/Components/BackgroundField.qml:55
+#: src/Components/VideoInfoBackgroundColorField.qml:57
+#: src/Components/VideoInfoTextColorField.qml:57
+msgctxt "@title:window"
+msgid "Select Color"
+msgstr "Izvēlieties krāsu"
+
+#: src/Components/ClearFilesField.qml:17
+msgctxt ""
+"@action:button; Empty the list of files. The files are not deleted from disk"
+msgid "Clear files"
+msgstr "Notīrīt datnes"
+
+#: src/Components/CloseAppButton.qml:15
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Aizvērt"
+
+#: src/Components/ColumnsField.qml:23
+msgctxt "@label"
+msgid "Columns"
+msgstr "Kolonnas"
+
+#: src/Components/ImageSaveLocationField.qml:26
+msgctxt "@label where the image is going to be saved"
+msgid "Save location"
+msgstr "Saglabāšanas vieta"
+
+#: src/Components/ImageSaveLocationField.qml:37
+msgctxt "@label:listbox left mouse button"
+msgid "Same folder as video"
+msgstr "Tā pati mape, kur video"
+
+#: src/Components/ImageSaveLocationField.qml:38
+msgctxt "@label:listbox middle mouse button"
+msgid "Folder next to video"
+msgstr "Mape blakus video"
+
+#: src/Components/ImageSaveLocationField.qml:39
+msgctxt "@label:listbox right mouse button"
+msgid "Custom folder"
+msgstr "Pielāgota mape"
+
+#: src/Components/ImageSaveLocationField.qml:68
+msgctxt "@info:tooltip"
+msgid "name of the folder"
+msgstr "mapes nosaukums"
+
+#: src/Components/ImageSaveLocationField.qml:91
+msgctxt "@info:tooltip"
+msgid "path to the folder"
+msgstr "ceļš uz mapi"
+
+#: src/Components/ImageSaveLocationField.qml:99
+msgctxt "@title:window"
+msgid "Select folder"
+msgstr "Izvēlieties mapi"
+
+#: src/Components/RowsField.qml:23
+msgctxt "@label"
+msgid "Rows"
+msgstr "Rindas"
+
+#: src/Components/RunField.qml:17
+msgctxt "@action:button"
+msgid "Run"
+msgstr "Palaist"
+
+#: src/Components/ShowThumbTimeField.qml:17
+msgctxt "@option:check"
+msgid "Show thumbnails time"
+msgstr "Rādīt sīktēlu laiku"
+
+#: src/Components/ShowVideoInfoField.qml:17
+msgctxt "@option:check"
+msgid "Show video info"
+msgstr "Rādīt video informāciju"
+
+#: src/Components/SpacingField.qml:21
+msgctxt "@label"
+msgid "Spacing"
+msgstr "Atstarpe"
+
+#: src/Components/ThumbWidthField.qml:23
+msgctxt "@label"
+msgid "Thumbnail width"
+msgstr "Sīktēla platums"
+
+#: src/Components/VideoInfoAlwaysShowHoursField.qml:17
+msgctxt "@label"
+msgid "Always show hours"
+msgstr "Vienmēr rādīt stundas"
+
+#: src/Components/VideoInfoAlwaysShowHoursField.qml:27
+msgctxt "@info:tooltip"
+msgid ""
+"Checked: shows hours as “00“ (two zeros) when video length is under an hour\n"
+"\n"
+"Unchecked: only minutes and seconds are shown"
+msgstr ""
+"Atzīmēts: ja video ir īsāks par stundu, stundas tiek rādītas kā „00“ (divas "
+"nulles)\n"
+"\n"
+"Neatzīmēts: tiek rādītas tikai minūtes un sekundes"
+
+#: src/Components/VideoInfoTextColorField.qml:23
+msgctxt "@label"
+msgid "Text color"
+msgstr "Teksta krāsa"
+
+#: src/FilesView.qml:91
+msgctxt "@action:inmenu"
+msgid "Open video folder"
+msgstr "Atvērt video mapi"
+
+#: src/FilesView.qml:102
+msgctxt "@action:inmenu"
+msgid "Remove"
+msgstr "Noņemt"
+
+#: src/FilesView.qml:121
+msgctxt "@action:inmenu"
+msgid "Open thumbnail"
+msgstr "Atvērt sīktēlu"
+
+#: src/Main.qml:55
+msgctxt "@label"
+msgid "Thumbnail settings"
+msgstr "Sīktēla iestatījumi"
+
+#: src/Main.qml:75
+msgctxt "@label"
+msgid "Video info settings"
+msgstr "Video informācijas iestatījumi"
